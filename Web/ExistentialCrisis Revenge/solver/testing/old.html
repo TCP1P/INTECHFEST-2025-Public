@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting</title>
+    <script>
+      let tabs = [];
+
+      for (let i = 0; i < 100; i++) {
+        const win = window.open("http://example.com/"+i);
+        if (win) tabs.push(win);
+      }
+      setTimeout(() => {
+        for (let tab of tabs) {
+          try {
+            tab.location.href = "http://localhost:1337";
+          } catch (err) {
+            console.error("Failed to redirect tab:", err);
+          }
+        }
+      }, 1100);
+      //   setTimeout(() => {
+      //     window.location.href = "http://localhost:1337";
+      //   }, 10000); // 1000 seconds
+    </script>
+  </head>
+  <body>
+    <h1>⏳ Please wait... Redirecting in 1000 seconds</h1>
+  </body>
+</html>

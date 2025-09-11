@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting</title>
+  </head>
+  <body>
+    <h1>⏳ Please wait... Redirecting </h1>
+    <script>
+      setTimeout(() => {
+        c = "{{ available_char }}";
+        identifierchar = "{{ identifier }}";
+        const a = document.createElement("a");
+        a.href = `http://localhost:1337`;
+        document.body.appendChild(a);
+        if (a) a.click();
+      }, 500); // 0.5 seconds
+    </script>
+  </body>
+</html>
