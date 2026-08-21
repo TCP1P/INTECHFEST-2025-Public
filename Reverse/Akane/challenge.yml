@@ -7,16 +7,14 @@ description: |
   
   Note: Flag is in the environment variable.
 
-type: "StaticContainer"
+type: "DynamicContainer"
 value: 1000
-
-flags:
-  - "INTECHFEST{aku-baru-tau-kalo-oob-di-argv-bisa-ngeleak-env-kwaokwaokawokawo}"
 
 provide: "./dist"
 
 
 container:
+    flagTemplate: "INTECHFEST{akane_b60b91ba_[TEAM_HASH]}"
     containerImage: "{{.slug}}:latest"
     memoryLimit: 512
     cpuCount: 2

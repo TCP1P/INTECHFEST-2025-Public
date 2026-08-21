@@ -20,8 +20,5 @@ RUN mkdir -p /app/static
 # Expose port 5000
 EXPOSE 5000
 
-# Set environment variable
-ENV FLAG=INTECHFEST{aku-baru-tau-kalo-oob-di-argv-bisa-ngeleak-env-kwaokwaokawokawo}
-
 # Run the application
-CMD ["./main"]
+CMD ["sh", "-c", ": \"${GZCTF_FLAG:?GZCTF_FLAG is required}\"; export FLAG=\"$GZCTF_FLAG\"; unset GZCTF_FLAG; exec ./main"]
