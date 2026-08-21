@@ -9,16 +9,14 @@ description: '<img src="https://i.pinimg.com/originals/c4/6b/4d/c46b4da20a8068b6
   ---
 
   Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/Akane).'
-type: StaticContainer
+type: DynamicContainer
 category: Reverse
 minScoreRate: 0.25
 difficulty: 5
 disableBloodBonus: false
-flags:
-- INTECHFEST{aku-baru-tau-kalo-oob-di-argv-bisa-ngeleak-env-kwaokwaokawokawo}
+flagTemplate: INTECHFEST{akane_b60b91ba_[TEAM_HASH]}
 container:
   memoryLimit: 512
   cpuCount: 2
   exposePort: 5000
   enableTrafficCapture: false
-  enableSharedContainer: false

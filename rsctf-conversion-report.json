@@ -118,8 +118,10 @@
       "category": "Reverse",
       "source": "Reverse/Akane/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/Akane",
-      "type": "StaticContainer",
-      "warnings": [],
+      "type": "DynamicContainer",
+      "warnings": [
+        "no literal flag could be recovered; organizer review required"
+      ],
       "manifest": "Jeopardy/Reverse/akane/challenge.yaml"
     },
     {
