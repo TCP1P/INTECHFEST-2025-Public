@@ -122,7 +122,7 @@
       "warnings": [
         "no literal flag could be recovered; organizer review required"
       ],
-      "manifest": "Jeopardy/Reverse/akane/challenge.yaml"
+      "manifest": "Jeopardy/Reverse/akane-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "Fla(g)ppy Bird",
