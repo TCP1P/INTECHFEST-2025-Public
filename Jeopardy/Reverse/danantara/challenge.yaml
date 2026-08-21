@@ -1,0 +1,22 @@
+name: danantara
+author: yqroo
+description: 'danantara kau dan aku
+
+  danantara ctf dan aku
+
+  danantara rev dan aku
+
+  danantara format flag sisipkan string rahasiamu
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/danantara).'
+type: StaticAttachment
+category: Reverse
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flags:
+- INTECHFEST{KamuGG!!Bang_Fr!}
+provide: dist

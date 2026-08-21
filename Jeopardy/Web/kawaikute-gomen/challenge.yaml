@@ -1,0 +1,19 @@
+name: Kawaikute Gomen
+author: dimasc.tf
+description: 'http://{{.host}}:3000
+
+
+  <iframe style="width: 100%; height: 45vh; border: none;" src="https://www.youtube.com/embed/K4xLi8IF1FM?autoplay=1&loop=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Web/kawaikute-gomen).'
+type: StaticAttachment
+category: Web
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flags:
+- INTECHFEST{grpc_is_fun_123456789i149124759391247!}
+provide: dist

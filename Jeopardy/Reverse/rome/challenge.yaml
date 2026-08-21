@@ -1,0 +1,21 @@
+name: Rome
+author: yqroo
+description: 'All roads lead to Rome
+
+  Apparently, just one road succeeds.
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/Rome).'
+type: StaticAttachment
+category: Reverse
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+hints:
+- Have you found `win` function? Have you tried debugging the program with flag format input? To make it easier, you could solve one block (x node) at a time sequentially, because for the last node in each block there’s some move/direction shuffling happening, isn’t there?
+- 'charset: INTECHFEST\{[a-z_''\-:\?]+\}'
+flags:
+- INTECHFEST{do_u_think_it's_a-maze-ing?:pp}
+provide: dist

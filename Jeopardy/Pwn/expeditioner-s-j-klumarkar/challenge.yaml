@@ -1,0 +1,11 @@
+name: Expeditioner's Jǫklumarkar
+author: m3rr
+description: "<i>\n  The mountains have been crossed, and the expeditioners' tracks left all over the endless icefield.<br>\n  <a href=\"https://arknights.wiki.gg/wiki/Sami_(Feranmut)\" title=\"Sami (Feranmut)\">The split earth</a> talks to you, questions you, promises you.<br>\n  The quest for knowledge has no end, and misfortune is only the beginning.<br>\n</i>\n\nnot every journey has it's end and thus the expeditioners' leave their last footprint as a name in the snow, j0klum4rkar\n\n---\nHistorical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Pwn/expeditioner-joklumarkar)."
+type: StaticAttachment
+category: Pwn
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flags:
+- INTECHFEST{venture on her own seeking the unknown and unveil it's secret, Magallan learn more about Sami}
+provide: dist

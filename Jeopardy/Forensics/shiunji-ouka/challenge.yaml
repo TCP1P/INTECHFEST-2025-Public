@@ -1,0 +1,25 @@
+name: shiunji ouka
+author: keii
+description: 'I kinda wanted to try out a project my friend made (he is Chizuru''s fiancé),
+
+  so I downloaded it into my machine and followed the project guide exactly.
+
+  But out of nowhere, I couldn’t open one of my important document files.
+
+  WTF is happening?
+
+
+  password : `73c1818c4ee40dcc567fb5457f3ff9199714ee7272df573a59ae40113064b889`
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Forensics/shiunji-ouka).'
+type: StaticAttachment
+category: Forensics
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flags:
+- INTECHFEST{easy_shellc0de_ransomw4re!_00ef83dbcc}
+provide: dist

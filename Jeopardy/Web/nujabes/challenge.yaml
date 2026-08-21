@@ -1,0 +1,17 @@
+name: Nujabes
+author: repl
+description: "\n<iframe style=\"width: 100%; height: 45vh; border: none;\" src=\"https://www.youtube.com/embed/LC7-opq4Gik?autoplay=1&loop=1\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>\n\njUst soME bAsIC Next-generation web technology featuring Nujabes.\nAn HTTP/3 stack with a b4sIC browser extension. quite compelling, isn't it?\nDeep Dive into firefox maybe usefull for this challenge. \n\n- http://research.r3plican.dev:2931\n\n---\nHistorical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Web/Nujabes)."
+type: StaticAttachment
+category: Web
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+hints:
+- '(me sending my solver.py to chatgpt) explain this solver as tldr answer: here’s the super-short TL;DR: * It’s an end-to-end exploit runner that weaponizes a site’s **/report** feature and a permissive **HTTP/3 (QUIC)** upload flow to exfiltrate a local file from the target box. * **BaseAPI** (httpx) talks to the target: grabs a CSRF token, hits `/report`, and scrapes a dynamic filename from `/`. * **HTTP3** (custom QUIC client) does three things: “poke” the H3 service, **flip the server’s upload directory**, then **upload an HTML payload** (extensionless) that browsers treat as HTML; the payload’s placeholders are patched to point at the desired local path (`LEAKED`) and your webhook (`HOOK`). * A tiny **Flask hook server** (module `hook`) is started locally to host lure pages and receive stolen content; it also exposes flags like `grabbed`, `user_catch`, and a `forged` cookie value. * Orchestration flow:
+
+  1. start the hook server → 2) submit a report to your hook page to lure the privileged “bot” browser → 3) use H3 to plant the crafted file and adjust server paths → 4) wait until a victim hits the lure (so you get a usable cookie in `hook.forged`) → 5) with that cookie, submit another `/report` pointing to a **file://** URL on the server so the bot reads it and **sendBeacon**s the contents back to your webhook. * A small cleanup helper (`log_task_error`) restores the payload file to its placeholder form after use and logs the report response.
+
+  That’s it: one thread runs the webhook, the async tasks herd CSRF/report/H3 steps, and the loop waits for a caught user to pivot into file-read → exfil.'
+flags:
+- INTECHFEST{w31RD_F1r33F0X_B3haviouR_0r_whatwg}
+provide: dist

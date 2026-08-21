@@ -1,0 +1,34 @@
+name: interesting
+author: keii
+description: 'Yesterday started like any other day, just casually browsing the internet. That was until I stumbled upon something... interesting. I’m not exactly sure what it was, but soon after, my files became inaccessible.
+
+  Panicking, I remembered what a friend (he is Chizuru''s Fiancée) once told me: "If you ever find suspicious files, make sure to permanently delete them."
+
+
+  So I did. I deleted everything that looked even remotely suspicious.
+
+  No backups, no analysis, just gone.
+
+  Now I regret it deeply. Maybe if I had taken the time to investigate, there would’ve been a way to access my files again. But now all I have is a mystery... and a mess.
+
+
+  Can you figure out what happened and uncover what I destroyed?
+
+
+  Password: 62339f4615a5eda78085af3234179d39e66fe949b7681370cc18757c149445d9
+
+
+  Author''s note: There are two part of the flag in this challenge
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Forensics/interesting).'
+type: StaticAttachment
+category: Forensics
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flags:
+- INTECHFEST{imo_f0r3n51c_is_about_dynamic_4n4lys1s_and_becareful_of_sss_3xt3nn1ons_00efduba320e8}
+provide: dist

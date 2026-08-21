@@ -1,0 +1,5 @@
+ExistentialCrisis Revenge
+
+Original source: https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Web/ExistentialCrisis%20Revenge
+
+Local archive note: attachment archive exceeds RSCTF's per-file limit.

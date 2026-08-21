@@ -1,0 +1,20 @@
+name: Fla(g)ppy Bird
+author: aimardcr
+description: 'Flag? Just get 13371337 points!
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/Fla%28g%29ppy%20Bird).'
+type: StaticAttachment
+category: Reverse
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+hints:
+- Not only the global-metadata.dat is encrypted, but it's header fields (Il2CppGlobalMetadataHeader) is also shuffled, making it impossible for you to recover the original header unless you reverse it for days.
+- There should be a way for you to dump without needing the global-metadata.dat, maybe dynamically?
+flags:
+- INTECHFEST{Y3t_An0th3r_G4me_H4ck1ng_Ch4ll3nge}
+- INTECHFEST{Y3T_AN0TH3R_G4ME_H4CK1NG_CH4LL3NGE}
+provide: dist

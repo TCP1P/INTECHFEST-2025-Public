@@ -1,0 +1,11 @@
+name: prankster
+author: musafir
+description: "Yesterday my friend (he is Chizuru's Fiancée) give me an installer and told me to run it, it seems suspicious but i trust him so much, so i did it without thinking twice about the installer. \n\nand yes, nothing happen, but my friend (he is Chizuru's Fiancée) suddenly know about a story I wrote in secret! HOW how did he know?!!\n\nmirror: https://mega.nz/file/0pQEwbBR#KFfkiS5ExyEoyXdTIyi5Fx6ny5D7ec2M8ftsNOhriqk\npassword: notinfectedofc\n\n---\nHistorical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Forensics/prankster)."
+type: StaticAttachment
+category: Forensics
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flags:
+- INTECHFEST{created_by_aiof_course_392adc02}
+provide: dist

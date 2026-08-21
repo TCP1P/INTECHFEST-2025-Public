@@ -1,0 +1,193 @@
+{
+  "sourceRepository": "TCP1P/INTECHFEST-2025-Public",
+  "targetRepository": "TCP1P/INTECHFEST-2025-Public",
+  "private": false,
+  "events": [
+    "INTECHFEST CTF 2025"
+  ],
+  "challenges": [
+    {
+      "name": "SHAW",
+      "category": "Crypto",
+      "source": "Crypto/SHAW/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Crypto/SHAW",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "Jeopardy/Crypto/shaw/challenge.yaml"
+    },
+    {
+      "name": "dahlah",
+      "category": "Crypto",
+      "source": "Crypto/dahlah/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Crypto/dahlah",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "Jeopardy/Crypto/dahlah/challenge.yaml"
+    },
+    {
+      "name": "piano man",
+      "category": "Crypto",
+      "source": "Crypto/piano man/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Crypto/piano%20man",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "Jeopardy/Crypto/piano-man/challenge.yaml"
+    },
+    {
+      "name": "bocchi the witch",
+      "category": "Crypto",
+      "source": "Crypto/silent witch/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Crypto/silent%20witch",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "Jeopardy/Crypto/bocchi-the-witch/challenge.yaml"
+    },
+    {
+      "name": "interesting",
+      "category": "Forensics",
+      "source": "Forensics/interesting/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Forensics/interesting",
+      "type": "StaticAttachment",
+      "warnings": [
+        "no player attachment files were present"
+      ],
+      "manifest": "Jeopardy/Forensics/interesting/challenge.yaml"
+    },
+    {
+      "name": "prankster",
+      "category": "Forensics",
+      "source": "Forensics/prankster/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Forensics/prankster",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "Jeopardy/Forensics/prankster/challenge.yaml"
+    },
+    {
+      "name": "shiunji ouka",
+      "category": "Forensics",
+      "source": "Forensics/shiunji-ouka/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Forensics/shiunji-ouka",
+      "type": "StaticAttachment",
+      "warnings": [
+        "no player attachment files were present"
+      ],
+      "manifest": "Jeopardy/Forensics/shiunji-ouka/challenge.yaml"
+    },
+    {
+      "name": "trickster",
+      "category": "Forensics",
+      "source": "Forensics/trickster/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Forensics/trickster",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "Jeopardy/Forensics/trickster/challenge.yaml"
+    },
+    {
+      "name": "ESPFree",
+      "category": "Pwn",
+      "source": "Pwn/ESPFree/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Pwn/ESPFree",
+      "type": "StaticAttachment",
+      "warnings": [
+        "no player attachment files were present"
+      ],
+      "manifest": "Jeopardy/Pwn/espfree/challenge.yaml"
+    },
+    {
+      "name": "Expeditioner's Jǫklumarkar",
+      "category": "Pwn",
+      "source": "Pwn/expeditioner-joklumarkar/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Pwn/expeditioner-joklumarkar",
+      "type": "StaticAttachment",
+      "warnings": [
+        "no player attachment files were present"
+      ],
+      "manifest": "Jeopardy/Pwn/expeditioner-s-j-klumarkar/challenge.yaml"
+    },
+    {
+      "name": "Write Only",
+      "category": "Pwn",
+      "source": "Pwn/writeonly/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Pwn/writeonly",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "Jeopardy/Pwn/write-only/challenge.yaml"
+    },
+    {
+      "name": "Akane",
+      "category": "Reverse",
+      "source": "Reverse/Akane/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/Akane",
+      "type": "StaticContainer",
+      "warnings": [],
+      "manifest": "Jeopardy/Reverse/akane/challenge.yaml"
+    },
+    {
+      "name": "Fla(g)ppy Bird",
+      "category": "Reverse",
+      "source": "Reverse/Fla(g)ppy Bird/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/Fla%28g%29ppy%20Bird",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "Jeopardy/Reverse/fla-g-ppy-bird/challenge.yaml"
+    },
+    {
+      "name": "Rome",
+      "category": "Reverse",
+      "source": "Reverse/Rome/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/Rome",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "Jeopardy/Reverse/rome/challenge.yaml"
+    },
+    {
+      "name": "danantara",
+      "category": "Reverse",
+      "source": "Reverse/danantara/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/danantara",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "Jeopardy/Reverse/danantara/challenge.yaml"
+    },
+    {
+      "name": "ExistentialCrisis Revenge",
+      "category": "Web",
+      "source": "Web/ExistentialCrisis Revenge/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Web/ExistentialCrisis%20Revenge",
+      "type": "StaticAttachment",
+      "warnings": [
+        "attachment archive exceeds RSCTF's per-file limit"
+      ],
+      "manifest": "Jeopardy/Web/existentialcrisis-revenge/challenge.yaml"
+    },
+    {
+      "name": "Nujabes",
+      "category": "Web",
+      "source": "Web/Nujabes/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Web/Nujabes",
+      "type": "StaticAttachment",
+      "warnings": [
+        "attachment archive exceeds RSCTF's per-file limit"
+      ],
+      "manifest": "Jeopardy/Web/nujabes/challenge.yaml"
+    },
+    {
+      "name": "CTFify CLI Web Interface",
+      "category": "Web",
+      "source": "Web/ctfify/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Web/ctfify",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "Jeopardy/Web/ctfify-cli-web-interface/challenge.yaml"
+    },
+    {
+      "name": "Kawaikute Gomen",
+      "category": "Web",
+      "source": "Web/kawaikute-gomen/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Web/kawaikute-gomen",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "Jeopardy/Web/kawaikute-gomen/challenge.yaml"
+    }
+  ]
+}
