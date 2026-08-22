@@ -11,9 +11,15 @@
       "category": "Crypto",
       "source": "Crypto/SHAW/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Crypto/SHAW",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "Jeopardy/Crypto/shaw/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'INTECHFEST{shaw______________________[TEAM_HASH]}'",
+        "dynamic flag delivery uses the raw flag artifact adapter",
+        "dynamic runtime compatibility rewrote 2 archived flag occurrence(s)"
+      ],
+      "manifest": "Jeopardy/Crypto/shaw-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "dahlah",
@@ -21,6 +27,7 @@
       "source": "Crypto/dahlah/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Crypto/dahlah",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "Jeopardy/Crypto/dahlah/challenge.yaml"
     },
@@ -30,6 +37,7 @@
       "source": "Crypto/piano man/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Crypto/piano%20man",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "Jeopardy/Crypto/piano-man/challenge.yaml"
     },
@@ -38,9 +46,15 @@
       "category": "Crypto",
       "source": "Crypto/silent witch/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Crypto/silent%20witch",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "Jeopardy/Crypto/bocchi-the-witch/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'INTECHFEST{bocchi_the_witch___________________________________[TEAM_HASH]}'",
+        "dynamic flag delivery proven through archived full flag literal",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
+      ],
+      "manifest": "Jeopardy/Crypto/bocchi-the-witch-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "interesting",
@@ -48,6 +62,7 @@
       "source": "Forensics/interesting/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Forensics/interesting",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [
         "no player attachment files were present"
       ],
@@ -59,6 +74,7 @@
       "source": "Forensics/prankster/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Forensics/prankster",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "Jeopardy/Forensics/prankster/challenge.yaml"
     },
@@ -68,6 +84,7 @@
       "source": "Forensics/shiunji-ouka/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Forensics/shiunji-ouka",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [
         "no player attachment files were present"
       ],
@@ -79,6 +96,7 @@
       "source": "Forensics/trickster/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Forensics/trickster",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "Jeopardy/Forensics/trickster/challenge.yaml"
     },
@@ -87,11 +105,15 @@
       "category": "Pwn",
       "source": "Pwn/ESPFree/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Pwn/ESPFree",
-      "type": "StaticAttachment",
+      "type": "DynamicContainer",
+      "runtimeReason": null,
       "warnings": [
-        "no player attachment files were present"
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'INTECHFEST{espfree___________________________________________________________________[TEAM_HASH]}'",
+        "dynamic flag delivery proven through archived full flag literal",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
       ],
-      "manifest": "Jeopardy/Pwn/espfree/challenge.yaml"
+      "manifest": "Jeopardy/Pwn/espfree-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "Expeditioner's Jǫklumarkar",
@@ -99,6 +121,7 @@
       "source": "Pwn/expeditioner-joklumarkar/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Pwn/expeditioner-joklumarkar",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [
         "no player attachment files were present"
       ],
@@ -109,9 +132,15 @@
       "category": "Pwn",
       "source": "Pwn/writeonly/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Pwn/writeonly",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "Jeopardy/Pwn/write-only/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'INTECHFEST{write_only_________________[TEAM_HASH]}'",
+        "dynamic flag delivery uses the gzip cpio flag image adapter",
+        "dynamic runtime compatibility rewrote 0 archived flag occurrence(s)"
+      ],
+      "manifest": "Jeopardy/Pwn/write-only-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "Akane",
@@ -119,9 +148,8 @@
       "source": "Reverse/Akane/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/Akane",
       "type": "DynamicContainer",
-      "warnings": [
-        "no literal flag could be recovered; organizer review required"
-      ],
+      "runtimeReason": null,
+      "warnings": [],
       "manifest": "Jeopardy/Reverse/akane-rsctf-dynamic/challenge.yaml"
     },
     {
@@ -130,6 +158,7 @@
       "source": "Reverse/Fla(g)ppy Bird/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/Fla%28g%29ppy%20Bird",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "Jeopardy/Reverse/fla-g-ppy-bird/challenge.yaml"
     },
@@ -139,6 +168,7 @@
       "source": "Reverse/Rome/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/Rome",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "Jeopardy/Reverse/rome/challenge.yaml"
     },
@@ -148,6 +178,7 @@
       "source": "Reverse/danantara/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Reverse/danantara",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "Jeopardy/Reverse/danantara/challenge.yaml"
     },
@@ -157,6 +188,7 @@
       "source": "Web/ExistentialCrisis Revenge/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Web/ExistentialCrisis%20Revenge",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [
         "attachment archive exceeds RSCTF's per-file limit"
       ],
@@ -168,6 +200,7 @@
       "source": "Web/Nujabes/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Web/Nujabes",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [
         "attachment archive exceeds RSCTF's per-file limit"
       ],
@@ -178,9 +211,15 @@
       "category": "Web",
       "source": "Web/ctfify/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Web/ctfify",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "Jeopardy/Web/ctfify-cli-web-interface/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'INTECHFEST{ctfify_cli_web_interface__________[TEAM_HASH]}'",
+        "dynamic flag delivery proven through archived full flag literal",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
+      ],
+      "manifest": "Jeopardy/Web/ctfify-cli-web-interface-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "Kawaikute Gomen",
@@ -188,6 +227,7 @@
       "source": "Web/kawaikute-gomen/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Web/kawaikute-gomen",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "Jeopardy/Web/kawaikute-gomen/challenge.yaml"
     }

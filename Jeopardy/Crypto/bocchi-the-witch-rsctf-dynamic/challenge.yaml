@@ -1,0 +1,25 @@
+name: bocchi the witch
+author: azuketto
+description: 'numbers numbers numbers
+
+
+  https://myanimelist.net/manga/142171/Silent_Witch__Chinmoku_no_Majo_no_Kakushigoto
+
+
+  {{ .host }} 8058
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/INTECHFEST-2025-Public/tree/main/Crypto/silent%20witch).'
+type: DynamicContainer
+category: Crypto
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flagTemplate: INTECHFEST{bocchi_the_witch___________________________________[TEAM_HASH]}
+container:
+  memoryLimit: 128
+  cpuCount: 1
+  exposePort: 8010
+  enableTrafficCapture: false
